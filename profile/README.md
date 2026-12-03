@@ -14,7 +14,7 @@ Pick what interests you: research updates, labs and code releases, contributing,
 (thesis and REU), industry pilots and field testing, or workshops. Occasional emails only, and you
 can opt out any time.
 
-### **[🔗 Follow me on LinkedIn](https://www.linkedin.com/in/aaron-costin/)**
+### **[🔗 Follow Dr. Costin on LinkedIn](https://www.linkedin.com/in/aaron-costin/)**
 
 Demos, research news, and the book launch, as they happen.
 
