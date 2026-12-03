@@ -1,99 +1,50 @@
-<div align="center">
-
 # Smart Construction IoT
 
-**Bringing connected sensing to the jobsite — one buildable step at a time.**
+**Sensors, data, and decisions on the jobsite.**
 
-Home of the companion materials for
-*The Essential IoT Integration Handbook for Smart Construction* (Elsevier).
+Hands-on Internet of Things research and teaching from the Smart Construction Informatics (SCI) Lab at
+the University of Florida. We build practical, low-cost monitoring systems for construction, and we
+want people to build them with us.
 
-</div>
+## 🙋 Get involved
 
----
+### **[👉 Sign up for updates and opportunities](https://forms.cloud.microsoft/r/ksHLJTtaCL)**
 
-## About
+Pick what interests you: research updates, labs and code releases, contributing, student research
+(thesis and REU), industry pilots and field testing, or workshops. Occasional emails only, and you
+can opt out any time.
 
-This organization hosts the hands-on companion materials for **_The Essential IoT Integration
-Handbook for Smart Construction_**, a practitioner- and student-focused guide to designing,
-building, deploying, and operating Internet-of-Things systems on construction sites.
+### **[🔗 Follow me on LinkedIn](https://www.linkedin.com/in/aaron-costin/)**
 
-The handbook is built around a single idea: you learn an IoT system best by **building one**. It takes
-the reader from a first temperature reading on a benchtop sensor all the way to a deployed, accepted,
-and maintained monitoring system — the **Smart Jobsite Cloud Gateway**.
+Demos, research news, and the book launch, as they happen.
 
-## The book
+## 📘 The book: coming soon
 
-*The Essential IoT Integration Handbook for Smart Construction*
+***Internet of Things Integration for Civil Engineering and Construction Management***
+A. Costin, K. Morman, and J. McNair (Elsevier)
 
-**Authors:** Aaron Costin · Kyle Morman · Janise McNair
-**Publisher:** Elsevier · *(edition / ISBN / year — forthcoming)*
+A textbook and practical guide to bringing IoT into construction, from technology selection and
+network design to deployment, data, and AI. Each chapter pairs the concepts with a hands-on lab, and
+the labs build into one working jobsite monitoring system.
 
-A ten-chapter, practitioner-oriented handbook that pairs the concepts of construction IoT —
-devices and sensors, wireless networking, data management, deployment planning, real-time
-monitoring, and system operations — with a continuous, hands-on project carried from the first
-chapter to the last.
+<!-- When the book is out, replace the line below with: **[About the book →](PASTE-PUBLISHER-BOOK-URL)** -->
+*A link will be posted here when the book is released.*
 
-## A three-tier, hands-on approach
+## 🧪 Companion labs: coming with the book
 
-The handbook teaches through one connected project, layered across three tiers so readers can engage
-at the depth that suits them:
+Runnable code, wiring, and worksheets for every lab, ending in the **Smart Jobsite Cloud Gateway**.
 
-- **Chapter Activities** — a worksheet-style design exercise in every chapter, written to be
-  vendor-neutral and durable.
-- **Appendix Labs** — concrete, step-by-step builds using commodity hardware and open tools, each one
-  picking up where the last left off.
-- **Companion code** — a living repository of the sketches and host scripts that bring each lab to
-  life, released alongside the book.
+<!-- When the companion materials are out, replace the line below with: **[Get the companion labs →](PASTE-COMPANION-URL)** -->
+*The labs will be released with the book. A link will be posted here.*
 
-The project grows one dependable step at a time:
+## 🔬 What we work on
 
-| Stage | What the reader builds |
-|---|---|
-| First reading | A sensor node reporting temperature and humidity over serial |
-| Structured data | A checked, structured payload the host can trust |
-| To the cloud | A node → gateway → cloud path to a live dashboard |
-| Install & accept | A commissioning checklist and a measured acceptance test |
-| Alerts & control | Threshold alerts, plus local safety that survives a network loss |
-| Operations | Health monitoring that flags a silent node |
-| **Capstone** | The complete **Smart Jobsite Cloud Gateway**, assembled from every part |
-
-## The stack
-
-Commodity, widely available, and approachable for newcomers — and deliberately portable, so readers
-can follow along on the hardware and operating system they already have:
-
-- **Hardware:** runs across common microcontroller platforms — Arduino, ESP32, and other
-  Arduino-compatible boards — paired with an inexpensive temperature–humidity sensor.
-- **Host:** small, dependency-light Python scripts that run on Windows, macOS, and Linux.
-- **Cloud:** a free-tier cloud dashboard, with an open-source, self-hosted alternative noted throughout.
-
-## Who it's for
-
-- **Construction professionals** exploring IoT for the first time.
-- **Students** in construction, civil, and related engineering programs.
-- **Educators** looking for a project-based path into connected construction systems.
-
-## Companion repository
-
-The companion code repository accompanies the book and is made available to readers. Watch this space
-for the public release.
-
-## Credits
-
-The companion materials are created and maintained by:
-
-- **Aaron Costin** — lead author and maintainer
-- **Vikram Narre** — lab imagery and hardware testing
+- **Jobsite monitoring:** temperature, humidity, and environmental sensing, from a first reading to a deployed gateway
+- **Data you can trust:** structured, checked payloads, measured acceptance tests, and alerts that fire on real changes
+- **Hardware-agnostic designs:** commodity boards and open-source tools
+- **Research on real projects:** field deployments on active building projects
 
 ---
 
-<div align="center">
-
-*Smart construction starts with a single, trustworthy reading.*
-
-📫 **Contact:** *[ add a project or corresponding-author contact ]*
-
-© 2026 Aaron Costin and Vikram Narre. Companion materials for
-*The Essential IoT Integration Handbook for Smart Construction*; the book is © Elsevier.
-
-</div>
+Led by **Aaron Costin, Ph.D., P.E.**, M.E. Rinker, Sr. School of Construction Management, University
+of Florida · [aaron.costin@ufl.edu](mailto:aaron.costin@ufl.edu) · [LinkedIn](https://www.linkedin.com/in/aaron-costin/)
